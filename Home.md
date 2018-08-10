@@ -1,1 +1,1 @@
-Welcome to the adyen-ios wiki!
+- [Migrating from V1 to V2](https://github.com/Adyen/adyen-ios/wiki/Migrating-from-V1-to-V2)
