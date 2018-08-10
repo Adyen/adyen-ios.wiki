@@ -94,7 +94,7 @@ let appearance  = Appearance()
 let checkoutController = CheckoutController(presentingViewController: self, delegate: self, appearance: appearance)
 ```
 
-# CUSTOM INTEGRATION
+# Custom Integration
 
 ## Starting a payment
 
