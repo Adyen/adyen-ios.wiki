@@ -1,2 +1,2 @@
-- [Migrating from version 1 to version 2](https://github.com/Adyen/adyen-ios/wiki/Migrating-from-V1-to-V2)
+- [Migrating from V1 to V2](https://github.com/Adyen/adyen-ios/wiki/Migrating-from-V1-to-V2)
 - [Using Adyen as a static framework](https://github.com/Adyen/adyen-ios/wiki/Using-Adyen-as-a-static-framework)
